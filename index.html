@@ -10,6 +10,9 @@
 <title>Calorie Tracker</title>
 <link rel="manifest" href="manifest.json" />
 <link rel="apple-touch-icon" href="icon-192.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   :root {
     --bg: #000000;
@@ -28,24 +31,31 @@
   html, body {
     margin: 0; padding: 0;
     background: var(--bg); color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     -webkit-tap-highlight-color: transparent;
+    letter-spacing: -0.01em;
   }
   body { padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
-  header { padding: 20px 20px 4px; position: sticky; top: 0; background: var(--bg); z-index: 5; }
-  h1 { font-size: 20px; margin: 0 0 4px; font-weight: 600; }
-  .subtitle { color: var(--muted); font-size: 13px; margin: 0; }
+  header { padding: 22px 20px 6px; position: sticky; top: 0; background: var(--bg); z-index: 5; }
+  h1 { font-size: 22px; margin: 0 0 4px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 13px; margin: 0; font-weight: 500; }
   main { padding: 12px 20px 130px; max-width: 480px; margin: 0 auto; }
 
-  .card { background: var(--card); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+  .card {
+    background: var(--card); border-radius: 18px; padding: 18px; margin-bottom: 14px;
+    border: 1px solid rgba(255,255,255,0.045);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.03) inset, 0 10px 24px -16px rgba(0,0,0,0.6);
+    transition: transform .15s ease;
+  }
   .card.hidden { display: none; }
-  .section-label { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 12px; }
+  .section-label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
 
   label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
   input {
-    width: 100%; padding: 12px 14px; border-radius: 10px;
+    width: 100%; padding: 13px 14px; border-radius: 12px;
     border: 1px solid #2a2e37; background: #0a0a0a; color: var(--text);
-    font-size: 16px; margin-bottom: 12px;
+    font-size: 16px; margin-bottom: 12px; font-family: inherit;
+    transition: border-color .15s ease;
   }
   input:focus { outline: none; border-color: var(--accent); }
   .input-row { display: flex; gap: 8px; align-items: flex-start; }
@@ -68,22 +78,31 @@
   .suggestion-item:active { background: #1c1c1e; }
   .suggestion-empty { padding: 12px 14px; font-size: 13px; color: var(--muted); }
 
-  button { width: 100%; padding: 14px; border-radius: 10px; border: none; background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 16px; cursor: pointer; }
-  button:disabled { opacity: .5; }
+  button {
+    width: 100%; padding: 15px; border-radius: 12px; border: none; background: var(--accent);
+    color: var(--on-accent); font-weight: 600; font-size: 16px; cursor: pointer; font-family: inherit;
+    transition: transform .1s ease, opacity .15s ease;
+  }
+  button:active:not(:disabled) { transform: scale(0.97); }
+  button:disabled { opacity: .45; }
   button.secondary { background: transparent; border: 1px solid #2a2e37; color: var(--text); font-weight: 500; }
 
   .meal-pills { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
   .meal-pill {
-    flex: 1; min-width: 70px; text-align: center; padding: 8px 6px; border-radius: 20px;
+    flex: 1; min-width: 70px; text-align: center; padding: 9px 6px; border-radius: 20px;
     background: #0a0a0a; border: 1px solid #2a2e37; color: var(--muted); font-size: 12px; cursor: pointer;
+    font-weight: 500; transition: background .15s ease, border-color .15s ease, transform .1s ease;
   }
+  .meal-pill:active { transform: scale(0.96); }
   .meal-pill.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; }
 
   .qty-row { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
   .qty-pill {
-    flex: 1; min-width: 54px; text-align: center; padding: 8px 4px; border-radius: 10px;
+    flex: 1; min-width: 54px; text-align: center; padding: 9px 4px; border-radius: 10px;
     background: #0a0a0a; border: 1px solid #2a2e37; color: var(--muted); font-size: 13px; cursor: pointer;
+    font-weight: 500; transition: background .15s ease, border-color .15s ease, transform .1s ease;
   }
+  .qty-pill:active { transform: scale(0.96); }
   .qty-pill.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; }
 
   .status { font-size: 13px; margin-top: 8px; min-height: 18px; }
@@ -91,16 +110,17 @@
   .status.err { color: var(--danger); }
 
   .totals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .stat { background: #0a0a0a; border-radius: 10px; padding: 10px 12px; }
-  .stat .val { font-size: 18px; font-weight: 600; }
-  .stat .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; }
-  .bar-track { height: 3px; background: var(--track); border-radius: 2px; margin-top: 6px; }
-  .bar-fill { height: 100%; border-radius: 2px; }
+  .stat { background: #0a0a0a; border-radius: 12px; padding: 11px 12px; }
+  .stat .val { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
+  .stat .lbl { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
+  .bar-track { height: 3px; background: var(--track); border-radius: 2px; margin-top: 7px; }
+  .bar-fill { height: 100%; border-radius: 2px; transition: width .3s ease; }
 
-  .ring-wrap { position: relative; width: 168px; height: 168px; margin: 4px auto 22px; }
+  .ring-wrap { position: relative; width: 168px; height: 168px; margin: 8px auto 24px; }
   .ring-wrap .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .ring-wrap .val { font-size: 28px; font-weight: 600; }
-  .ring-wrap .lbl { font-size: 12px; color: var(--muted); }
+  .ring-wrap .val { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+  .ring-wrap .lbl { font-size: 12px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+  #ringProgress { transition: stroke-dashoffset .4s ease; }
 
   .meal-group-title { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; margin: 14px 0 6px; }
   .meal-group-title:first-child { margin-top: 0; }
@@ -125,14 +145,21 @@
   .legend-sw { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
 
   .bottomnav {
-    position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg);
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.85); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
     display: flex; justify-content: space-around; align-items: center;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     border-top: 0.5px solid rgba(255,255,255,0.08); max-width: 480px; margin: 0 auto; z-index: 10;
   }
-  .navicon { color: var(--muted); background: none; border: none; width: 40px; height: 40px; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .navicon { color: var(--muted); background: none; border: none; width: 40px; height: 40px; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: color .15s ease, transform .1s ease; }
+  .navicon:active { transform: scale(0.9); }
   .navicon.active { color: var(--accent); }
-  .fab { width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: flex; align-items: center; justify-content: center; border: none; cursor: pointer; padding: 0; }
+  .fab {
+    width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--on-accent);
+    display: flex; align-items: center; justify-content: center; border: none; cursor: pointer; padding: 0;
+    box-shadow: 0 4px 14px -4px rgba(201,146,47,0.5); transition: transform .1s ease;
+  }
+  .fab:active { transform: scale(0.92); }
 
   .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; }
   .overlay.hidden { display: none; }
@@ -145,7 +172,19 @@
   .cal-weekday { text-align: center; font-size: 11px; color: var(--muted); }
   .cal-day { text-align: center; padding: 8px 2px; border-radius: 10px; cursor: pointer; }
   .cal-day .num { font-size: 12px; }
-  .cal-day .dot { width: 5px; height: 5px; border-radius: 50%; margin: 4px auto 0; }
+  .cal-day .dot { border-radius: 50%; margin: 4px auto 0; transition: width .15s, height .15s; }
+
+  .preset-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+  .preset-row::-webkit-scrollbar { display: none; }
+  .preset-pill { display: flex; align-items: center; gap: 6px; background: #0a0a0a; border: 1px solid #2a2e37; border-radius: 20px; padding: 8px 8px 8px 14px; flex-shrink: 0; cursor: pointer; }
+  .preset-pill span { font-size: 13px; white-space: nowrap; }
+  .preset-del { width: 20px; height: 20px; padding: 0; background: none; color: var(--muted); display: flex; align-items: center; justify-content: center; border-radius: 50%; flex-shrink: 0; }
+
+  .activity-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #262a33; }
+  .activity-row:last-child { border-bottom: none; }
+  .activity-icon { width: 30px; height: 30px; border-radius: 50%; background: #0a0a0a; color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-right: 10px; }
+
+  .strava-status { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
 </style>
 </head>
 <body>
@@ -162,6 +201,11 @@
 <main>
 
   <section id="tab-oggi" class="tab-panel">
+
+    <div class="card" id="presetsCard" style="display:none;">
+      <p class="section-label">Pasti abituali</p>
+      <div class="preset-row" id="presetsRow"></div>
+    </div>
 
     <div class="card">
       <p class="section-label">Aggiungi voce</p>
@@ -216,6 +260,11 @@
       <div id="entriesList"></div>
     </div>
 
+    <div class="card hidden" id="stravaCard">
+      <p class="section-label">Attività recenti (Strava)</p>
+      <div id="stravaActivitiesList"></div>
+    </div>
+
   </section>
 
   <section id="tab-andamento" class="tab-panel hidden">
@@ -238,6 +287,18 @@
       <div class="totals-grid" style="grid-template-columns:repeat(2,1fr);">
         <div class="stat"><div class="lbl">Media kcal/giorno</div><div class="val" id="avgKcal">0</div></div>
         <div class="stat"><div class="lbl">Vs obiettivo</div><div class="val" id="avgDelta">0%</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="section-label">Andamento macro</p>
+      <div class="legend-row" style="margin-bottom:6px; justify-content:flex-start; gap:16px;">
+        <span><span class="legend-sw" style="background:#ff8a3d;"></span>Proteine</span>
+        <span><span class="legend-sw" style="background:#e5484d;"></span>Carbo</span>
+        <span><span class="legend-sw" style="background:#ffd23f;"></span>Grassi</span>
+      </div>
+      <div style="position:relative; width:100%; height:180px;">
+        <canvas id="macroLineChart" role="img" aria-label="Andamento di proteine, carboidrati e grassi nel periodo selezionato">Andamento macro nel periodo selezionato</canvas>
       </div>
     </div>
 
@@ -311,6 +372,16 @@
     <label for="setGoalFat">Obiettivo grassi (g/giorno)</label>
     <input id="setGoalFat" type="number" inputmode="decimal" />
     <button id="settingsSaveBtn">Salva</button>
+
+    <div class="hidden" id="stravaSection" style="margin-top:20px; padding-top:16px; border-top:0.5px solid rgba(255,255,255,0.08);">
+      <p class="section-label">Strava</p>
+      <div class="strava-status">
+        <span style="font-size:13px; color:var(--muted);" id="stravaStatusText">Non collegato</span>
+      </div>
+      <button class="secondary" id="stravaConnectBtn">Connetti Strava</button>
+      <button class="secondary hidden" id="stravaDisconnectBtn" style="margin-top:8px;">Disconnetti Strava</button>
+    </div>
+
     <button class="secondary" id="settingsCloseBtn" style="margin-top:8px;">Chiudi</button>
   </div>
 </div>
@@ -346,6 +417,7 @@
     </div>
 
     <button id="simCommitBtn">Registra tutto nel diario</button>
+    <button class="secondary" id="simSavePresetBtn" style="margin-top:8px;">Salva come pasto abituale</button>
     <button class="secondary" id="simClearBtn" style="margin-top:8px;">Svuota</button>
     <button class="secondary" id="simCloseBtn" style="margin-top:8px;">Chiudi</button>
     <div class="status" id="simStatus"></div>
@@ -354,7 +426,7 @@
 
 <script>
   // ====== CONFIGURA QUI ======
-  const API_URL = "https://script.google.com/macros/s/AKfycbwUWjYdd9D_t-oVfmi3C3SVAreOv4eVn43qcWo56LixrvPDGfZAKQZ4PMTQODgcRaHotQ/exec";
+  const API_URL = "https://script.google.com/macros/s/AKfycbzfM-iVOYEboCeDxx_7UGf9Hfar1srFCH2PNeFPNm4IyiH1Y2Hf0bZfymBDVczmRVrxfQ/exec";
   const DEFAULTS = { goalKcal: 2200, goalProt: 120, goalCarb: 250, goalFat: 70 };
   // Gli obiettivi si possono comunque cambiare in qualsiasi momento dalla
   // schermata Impostazioni dell'app (icona ingranaggio), senza toccare
@@ -377,7 +449,8 @@
     dots: '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>',
     chevronLeft: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
     chevronRight: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
-    close: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+    close: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    activity: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2 7 4-14 2 7h6"/></svg>'
   };
   ['navHome:home','navChart:chart','navAdd:plus','navCalendar:calendar','navUser:settings','scanBtn:barcode','calPrev:chevronLeft','calNext:chevronRight'].forEach(pair => {
     const [id, key] = pair.split(':');
@@ -600,6 +673,54 @@
     finally { addBtn.disabled = false; }
   });
 
+  // ---------- Pasti abituali ----------
+  const presetsCard = document.getElementById('presetsCard');
+  const presetsRow = document.getElementById('presetsRow');
+  let currentPresets = [];
+
+  async function loadPresets() {
+    if (!isConfigured()) return;
+    try {
+      const data = await apiGet({ action: 'getPresets' });
+      currentPresets = data.presets || [];
+      renderPresets(currentPresets);
+    } catch (err) { console.error(err); }
+  }
+
+  function renderPresets(presets) {
+    if (!presets.length) { presetsCard.style.display = 'none'; return; }
+    presetsCard.style.display = '';
+    presetsRow.innerHTML = presets.map(p => `
+      <div class="preset-pill" data-nome="${p.nome}">
+        <span>${p.nome}</span>
+        <span class="preset-del" data-nome="${p.nome}">${ICONS.close}</span>
+      </div>
+    `).join('');
+    presetsRow.querySelectorAll('.preset-pill').forEach(pill => {
+      pill.addEventListener('click', async (ev) => {
+        if (ev.target.closest('.preset-del')) return;
+        const preset = currentPresets.find(p => p.nome === pill.dataset.nome);
+        if (!preset || !isConfigured()) return;
+        pill.style.opacity = '0.5';
+        try {
+          for (const it of preset.items) {
+            await apiPost({ action: 'addEntry', alimento: it.alimento, quantita: it.quantita, pasto: selectedMeal });
+          }
+          loadLog();
+        } catch (err) { console.error(err); }
+        finally { pill.style.opacity = ''; }
+      });
+    });
+    presetsRow.querySelectorAll('.preset-del').forEach(del => {
+      del.addEventListener('click', async (ev) => {
+        ev.stopPropagation();
+        if (!confirm('Eliminare il pasto abituale "' + del.dataset.nome + '"?')) return;
+        await apiPost({ action: 'deletePreset', nome: del.dataset.nome });
+        loadPresets();
+      });
+    });
+  }
+
   // ---------- Navigazione tab ----------
   const tabOggi = document.getElementById('tab-oggi');
   const tabAndamento = document.getElementById('tab-andamento');
@@ -632,6 +753,7 @@
   let currentDays = 7;
   let lineChartInstance = null;
   let donutChartInstance = null;
+  let macroLineChartInstance = null;
 
   document.getElementById('periodPills').addEventListener('click', (ev) => {
     const el = ev.target.closest('.period-pill');
@@ -648,8 +770,41 @@
       const data = await apiGet({ action: 'getDailyTotals', days });
       if (data.error) throw new Error(data.error);
       renderLineChart(data.days || []);
+      renderMacroLineChart(data.days || []);
       renderDonutAndAverages(data.days || []);
     } catch (err) { console.error(err); }
+  }
+
+  function renderMacroLineChart(days) {
+    const protKey = findHeader(/prote/i);
+    const carbKey = findHeader(/carb/i);
+    const fatKey = findHeader(/grass/i);
+    const labels = days.map(d => {
+      const dt = new Date(d.date + 'T00:00:00');
+      return dt.toLocaleDateString('it-IT', { weekday: 'short' }).replace('.', '');
+    });
+    const mk = (key) => days.map(d => key ? (d.totals[key] || 0) : 0);
+
+    if (macroLineChartInstance) macroLineChartInstance.destroy();
+    macroLineChartInstance = new Chart(document.getElementById('macroLineChart'), {
+      type: 'line',
+      data: {
+        labels,
+        datasets: [
+          { label: 'Proteine', data: mk(protKey), borderColor: '#ff8a3d', backgroundColor: 'transparent', borderWidth: 2, tension: 0.35, pointRadius: 0, pointHoverRadius: 4 },
+          { label: 'Carboidrati', data: mk(carbKey), borderColor: '#e5484d', backgroundColor: 'transparent', borderWidth: 2, tension: 0.35, pointRadius: 0, pointHoverRadius: 4 },
+          { label: 'Grassi', data: mk(fatKey), borderColor: '#ffd23f', backgroundColor: 'transparent', borderWidth: 2, tension: 0.35, pointRadius: 0, pointHoverRadius: 4 }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { mode: 'index', intersect: false } },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: '#8e8e93', font: { size: 10 }, autoSkip: true, maxRotation: 0 } },
+          y: { display: false }
+        }
+      }
+    });
   }
 
   function renderLineChart(days) {
@@ -754,11 +909,16 @@
       const dayNum = idx + 1;
       const kcal = kcalKey ? (d.totals[kcalKey] || 0) : 0;
       let dotColor = 'transparent';
-      if (d.hasData) dotColor = kcal <= settings.goalKcal * 1.05 ? '#c9922f' : '#e5484d';
+      let dotSize = 0;
+      if (d.hasData) {
+        dotColor = kcal <= settings.goalKcal * 1.05 ? '#c9922f' : '#e5484d';
+        const ratio = kcal / settings.goalKcal;
+        dotSize = Math.round(Math.max(4, Math.min(15, 4 + ratio * 9)));
+      }
       const isToday = d.date === todayKey;
       html += `<div class="cal-day" data-date="${d.date}" style="${isToday ? 'background:#1c1c1e;' : ''}">
         <div class="num" style="color:${d.hasData ? '#fff' : '#8e8e93'};">${dayNum}</div>
-        <div class="dot" style="background:${dotColor};"></div>
+        <div class="dot" style="width:${dotSize}px; height:${dotSize}px; background:${dotColor};"></div>
       </div>`;
     });
     grid.innerHTML = html;
@@ -786,6 +946,61 @@
     document.getElementById('calDayDetail').classList.remove('hidden');
   }
 
+  // ---------- Strava ----------
+  const stravaCard = document.getElementById('stravaCard');
+  const stravaSection = document.getElementById('stravaSection');
+
+  function renderStravaActivities(activities) {
+    document.getElementById('stravaActivitiesList').innerHTML = activities.map(a => {
+      const dt = new Date(a.date);
+      const dateStr = dt.toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
+      return `<div class="activity-row">
+        <div class="activity-icon">${ICONS.activity}</div>
+        <div style="flex:1;">
+          <div class="name">${a.name}</div>
+          <div class="meta">${a.type} · ${a.distanceKm} km · ${a.movingMinutes} min · ${dateStr}</div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  async function loadStravaActivities() {
+    if (!isConfigured()) return;
+    try {
+      const data = await apiGet({ action: 'stravaActivities' });
+      if (!data.configured || !data.connected || !(data.activities || []).length) {
+        stravaCard.classList.add('hidden');
+        return;
+      }
+      renderStravaActivities(data.activities);
+      stravaCard.classList.remove('hidden');
+    } catch (err) { console.error(err); }
+  }
+
+  async function loadStravaStatus() {
+    if (!isConfigured()) return;
+    try {
+      const data = await apiGet({ action: 'stravaStatus' });
+      if (!data.configured) { stravaSection.classList.add('hidden'); return; }
+      stravaSection.classList.remove('hidden');
+      document.getElementById('stravaStatusText').textContent = data.connected ? 'Collegato ✓' : 'Non collegato';
+      document.getElementById('stravaConnectBtn').classList.toggle('hidden', data.connected);
+      document.getElementById('stravaDisconnectBtn').classList.toggle('hidden', !data.connected);
+    } catch (err) { console.error(err); }
+  }
+
+  document.getElementById('stravaConnectBtn').addEventListener('click', async () => {
+    try {
+      const data = await apiGet({ action: 'stravaAuthUrl' });
+      if (data.url) window.location.href = data.url;
+    } catch (err) { console.error(err); }
+  });
+  document.getElementById('stravaDisconnectBtn').addEventListener('click', async () => {
+    await apiPost({ action: 'stravaDisconnect' });
+    loadStravaStatus();
+    loadStravaActivities();
+  });
+
   // ---------- Impostazioni ----------
   const settingsOverlay = document.getElementById('settingsOverlay');
   function openSettings() {
@@ -794,6 +1009,7 @@
     document.getElementById('setGoalCarb').value = settings.goalCarb;
     document.getElementById('setGoalFat').value = settings.goalFat;
     settingsOverlay.classList.remove('hidden');
+    loadStravaStatus();
   }
   function closeSettings() { settingsOverlay.classList.add('hidden'); }
   document.getElementById('settingsSaveBtn').addEventListener('click', () => {
@@ -874,6 +1090,22 @@
   }
 
   document.getElementById('simClearBtn').addEventListener('click', () => { simRows = []; renderSimRows(); setStatus(simStatus, ''); });
+
+  document.getElementById('simSavePresetBtn').addEventListener('click', async () => {
+    if (!simRows.length) { setStatus(simStatus, 'Aggiungi almeno un alimento prima di salvare.', 'err'); return; }
+    const nome = window.prompt('Nome di questo pasto abituale (es. "Colazione classica"):');
+    if (!nome || !nome.trim()) return;
+    const btn = document.getElementById('simSavePresetBtn');
+    btn.disabled = true;
+    try {
+      const items = simRows.map(r => ({ alimento: r.nome, quantita: r.quantita }));
+      const res = await apiPost({ action: 'savePreset', nome: nome.trim(), items });
+      if (res.error) throw new Error(res.error);
+      setStatus(simStatus, 'Salvato come pasto abituale ✓', 'ok');
+      loadPresets();
+    } catch (err) { setStatus(simStatus, err.message, 'err'); }
+    finally { btn.disabled = false; }
+  });
 
   document.getElementById('simCommitBtn').addEventListener('click', async () => {
     if (!simRows.length) { setStatus(simStatus, 'Aggiungi almeno un alimento.', 'err'); return; }
@@ -981,6 +1213,8 @@
   // ---------- Init ----------
   loadFoods();
   loadLog();
+  loadPresets();
+  loadStravaActivities();
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(console.error); });
