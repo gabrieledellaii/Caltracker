@@ -1,0 +1,543 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Piano Allenamento Maratona e Bici 2027 v14//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piano Allenamento - Corsa e Palestra
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VEVENT
+UID:piano-20261202-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:GYM - Torso
+DESCRIPTION:Settimana 11 - CARICO\nPull-up 4x6-8 - OHP 4x8 - Cable row 3x10
+  - Dip 3x8-10 - Face pull 3x15\nRIR 2-3 - Durata 55 min\nNota: forza upper
+  body non interferisce con endurance gambe (no concurrent training interfe
+ rence)\nPRE (30-60 min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g
+  (circa 19 nette)\nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pa
+ ne di segale 100 g (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata 
+ tipo F (solo pesi): 2500 kcal - C 300 g - P 158 g nominali (circa 110 nett
+ e) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261203-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:RUN - Pista 4x1200m
+DESCRIPTION:Settimana 11 - CARICO\nDistanza: 8 km\nQuota alta intensita (20
+  percento volume - modello polarizzato 80/20)\nStruttura: WU 2 km Z2 - 4x1
+ 200m con 2 min recupero trot - CD 2 km Z2\nFC target: ripetute 162-172 bpm
+  (media sotto 172) - recupero a tempo fisso - WU e CD 125-140\nDurata: 48'
+ \nScarpa: Adizero 2 - stesso percorso del 24 novembre per il confronto\nPR
+ E (60-90 min prima): banana 120 g + 3 gallette (27 g) = C 46 g - niente ca
+ ffeina dopo le 14\nDURANTE: acqua\nPOST (cena entro 60 min): pollo 125 g +
+  riso 100 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43
+  g (circa 30 nette)\nGiornata tipo (ripetute): 2700 kcal - C 360 g - P 158
+  g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261204-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:GYM - Limbs
+DESCRIPTION:Settimana 11 - CARICO\nBraccia: Curl manubri 3x10 - Estensioni 
+ tricipiti ai cavi 3x12\nGambe: Calf raise a una gamba ginocchio teso 2x10 
+ per lato - Stacco rumeno a una gamba con manubrio leggero 2x8 per lato - C
+ amminata laterale con elastico 1x12 passi per lato - Alzate del tibiale an
+ teriore al muro 2x15\nRIR 4 - Durata 30-40 min\nLeggera: domani lungo\nPRE
+  (30-60 min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g (circa 19 
+ nette)\nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pane di segal
+ e 100 g (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata tipo F (sol
+ o pesi): 2500 kcal - C 300 g - P 158 g nominali (circa 110 nette) in 4-5 p
+ asti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261205-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:RUN - Long Run
+DESCRIPTION:Settimana 11 - CARICO\nDistanza: 15 km\nFC: 130-142 bpm (Z2 - t
+ etto 144 - allarme a 142)\nRespirazione nasale - conversazione fluente - u
+ ltimi km senza accelerare\nDurata: circa 1h25\nCorsa lunga della settimana
+  - scarpa: Neo Zen\nPRE (2-3 h prima): pasta 100 g crudi + 2 uova (100 g) 
+ + passata 150 g + olio 8 g = C 86 g - P 25 g (circa 18 nette)\nDURANTE: ac
+ qua - 1 gel o flask da C 25 g al minuto 40-45 con 100-150 ml di acqua (pro
+ va gel\, annota tolleranza)\nPOST (cena entro 60 min): pollo 150 g + riso 
+ 120 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 102 g - P 51 g (c
+ irca 35 nette)\nGiornata tipo A (lunga): 3000 kcal - C 380 g - P 158 g nom
+ inali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261206-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Settimana 11 - CARICO\nDistanza: 9 km\nFC: 130-144 bpm (Z2 - al
+ larme a 144)\nRespirazione nasale - conversazione fluente\nDurata: circa 5
+ 3'\nGiorno dopo il lungo - niente ripartenze\nPRE (se l ultimo pasto e a p
+ iu di 2.5 h): banana 120 g + 2 gallette (18 g) = C 38 g\nDURANTE: acqua\nP
+ OST (cena entro 60 min): pollo 125 g + riso 100 g crudi + verdure 250 g + 
+ grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGiornata tipo D
+  (corsa facile): 2500 kcal - C 310 g - P 158 g nominali (circa 110 nette) 
+ in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261207-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:GYM - Limbs
+DESCRIPTION:Settimana 12 - CARICO\nBraccia: Curl manubri 3x10 - Estensioni 
+ tricipiti ai cavi 3x12\nGambe: Calf raise a una gamba ginocchio teso 2x10 
+ per lato - Stacco rumeno a una gamba con manubrio leggero 2x8 per lato - C
+ amminata laterale con elastico 1x12 passi per lato - Alzate del tibiale an
+ teriore al muro 2x15\nRIR 4 - Durata 40 min\nPRE (30-60 min prima): banana
+  120 g + skyr 200 g = C 32 g - P 23 g (circa 19 nette)\nPOST (entro 90 min
+ ): 3 uova (150 g) + albumi 100 g + pane di segale 100 g (3 fette) = C 48 g
+  - P 36 g (circa 30 nette)\nGiornata tipo F (solo pesi): 2500 kcal - C 300
+  g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261208-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:RUN - Pista 5x1000m
+DESCRIPTION:Settimana 12 - CARICO\nDistanza: 9.5 km\nQuota alta intensita (
+ 20 percento volume - modello polarizzato 80/20)\nStruttura: WU 2 km Z2 - 5
+ x1000m con 2 min recupero trot - CD 1 km Z2\nFC target: ripetute 162-172 b
+ pm (media sotto 172) - recupero a tempo fisso - WU e CD 125-140\nDurata: c
+ irca 50'\nScarpa: Adizero 2\nPRE (60-90 min prima): banana 120 g + 3 galle
+ tte (27 g) = C 46 g - niente caffeina dopo le 14\nDURANTE: acqua\nPOST (ce
+ na entro 60 min): pollo 125 g + riso 100 g crudi + verdure 250 g + grana 1
+ 0 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGiornata tipo (ripetut
+ e): 2650 kcal - C 360 g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261209-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:GYM - Torso
+DESCRIPTION:Settimana 12 - CARICO\nPull-up 4x6-8 - OHP 4x8 - Cable row 3x10
+  - Dip 3x8-10 - Face pull 3x15\nRIR 2-3 - Durata 55 min\nNota: forza upper
+  body non interferisce con endurance gambe (no concurrent training interfe
+ rence)\nPRE (30-60 min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g
+  (circa 19 nette)\nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pa
+ ne di segale 100 g (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata 
+ tipo F (solo pesi): 2500 kcal - C 300 g - P 158 g nominali (circa 110 nett
+ e) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261210-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:RUN - Z2 Medio
+DESCRIPTION:Settimana 12 - CARICO\nDistanza: 10 km\nFC: 130-144 bpm (Z2 - a
+ llarme a 144)\nRespirazione nasale - conversazione fluente\nDurata: circa 
+ 59'\nGiorno dopo il Torso - niente ripartenze\nScarpa: Neo Zen\nPRE (se l 
+ ultimo pasto e a piu di 2.5 h): banana 120 g + 2 gallette (18 g) = C 38 g\
+ nDURANTE: acqua\nPOST (cena entro 60 min): pollo 125 g + riso 100 g crudi 
+ + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette
+ )\nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g nominali 
+ (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261211-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:GYM - Limbs
+DESCRIPTION:Settimana 12 - CARICO\nBraccia: Curl manubri 3x10 - Estensioni 
+ tricipiti ai cavi 3x12\nGambe: Calf raise a una gamba ginocchio teso 2x10 
+ per lato - Stacco rumeno a una gamba con manubrio leggero 2x8 per lato - C
+ amminata laterale con elastico 1x12 passi per lato - Alzate del tibiale an
+ teriore al muro 2x15\nRIR 4 - Durata 30-40 min\nLeggera: domani lungo\nPRE
+  (30-60 min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g (circa 19 
+ nette)\nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pane di segal
+ e 100 g (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata tipo F (sol
+ o pesi): 2500 kcal - C 300 g - P 158 g nominali (circa 110 nette) in 4-5 p
+ asti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261212-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:RUN - Long Run
+DESCRIPTION:Settimana 12 - CARICO\nDistanza: 16 km\nFC: 130-142 bpm (Z2 - t
+ etto 144 - allarme a 142)\nRespirazione nasale - conversazione fluente - u
+ ltimi km senza accelerare\nDurata: circa 1h35\nCorsa lunga della settimana
+  - prova generale dello schema gel da mezza - scarpa: Neo Zen\nPRE (2-3 h 
+ prima): pasta 100 g crudi + 2 uova (100 g) + passata 150 g + olio 8 g = C 
+ 86 g - P 25 g (circa 18 nette)\nDURANTE: acqua - 2 gel o flask da C 25 g (
+ totale C 50 g): minuto 40 e minuto 75\, ciascuno con 100-150 ml di acqua\n
+ POST (cena entro 60 min): pollo 150 g + riso 120 g crudi + verdure 250 g +
+  grana 10 g + olio 10 g = C 102 g - P 51 g (circa 35 nette)\nGiornata tipo
+  A (lunga): 3050 kcal - C 390 g - P 158 g nominali (circa 110 nette) in 4-
+ 5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261213-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Settimana 12 - CARICO\nDistanza: 8 km\nFC: 130-144 bpm (Z2 - al
+ larme a 144)\nRespirazione nasale - conversazione fluente\nDurata: circa 4
+ 7'\nGiorno dopo il lungo - niente ripartenze\nScarpa: Neo Zen\nPRE (se l u
+ ltimo pasto e a piu di 2.5 h): banana 120 g + 2 gallette (18 g) = C 38 g\n
+ DURANTE: acqua\nPOST (cena entro 60 min): pollo 125 g + riso 100 g crudi +
+  verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)
+ \nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g nominali (
+ circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261214-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:GYM - Limbs
+DESCRIPTION:Settimana 13 - CARICO\nBraccia: Curl manubri 3x10 - Estensioni 
+ tricipiti ai cavi 3x12\nGambe: Calf raise a una gamba ginocchio teso 2x10 
+ per lato - Stacco rumeno a una gamba con manubrio leggero 2x8 per lato - C
+ amminata laterale con elastico 1x12 passi per lato - Alzate del tibiale an
+ teriore al muro 2x15\nRIR 4 - Durata 40 min\nPRE (30-60 min prima): banana
+  120 g + skyr 200 g = C 32 g - P 23 g (circa 19 nette)\nPOST (entro 90 min
+ ): 3 uova (150 g) + albumi 100 g + pane di segale 100 g (3 fette) = C 48 g
+  - P 36 g (circa 30 nette)\nGiornata tipo F (solo pesi): 2500 kcal - C 300
+  g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261215-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:RUN - Pista 4x1200m
+DESCRIPTION:Settimana 13 - CARICO\nDistanza: 9 km\nQuota alta intensita (20
+  percento volume - modello polarizzato 80/20)\nStruttura: WU 10-12 min Z2 
+ + 2-3 allunghi brevi - 4x1200m con 2.5 min recupero trot - CD 1.5 km Z2\nF
+ C target: ripetute 162-172 bpm (media sotto 172) - recupero a tempo fisso 
+ - WU e CD 125-140\nDurata: circa 50'\nScarpa: Adizero 2 - stesso percorso 
+ del 3 dicembre per il confronto\nPRE (60-90 min prima): banana 120 g + 3 g
+ allette (27 g) = C 46 g - niente caffeina dopo le 14\nDURANTE: acqua\nPOST
+  (cena entro 60 min): pollo 125 g + riso 100 g crudi + verdure 250 g + gra
+ na 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGiornata tipo (rip
+ etute): 2700 kcal - C 360 g - P 158 g nominali (circa 110 nette) in 4-5 pa
+ sti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261216-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:GYM - Torso
+DESCRIPTION:Settimana 13 - CARICO\nPull-up 4x6-8 - OHP 4x8 - Cable row 3x10
+  - Dip 3x8-10 - Face pull 3x15\nRIR 2-3 - Durata 55 min\nNota: forza upper
+  body non interferisce con endurance gambe (no concurrent training interfe
+ rence)\nPRE (30-60 min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g
+  (circa 19 nette)\nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pa
+ ne di segale 100 g (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata 
+ tipo F (solo pesi): 2500 kcal - C 300 g - P 158 g nominali (circa 110 nett
+ e) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261216-2@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Settimana 13 - CARICO\nDistanza: 10 km\nFC: 130-144 bpm (Z2 - a
+ llarme a 144)\nRespirazione nasale - conversazione fluente\nDurata: circa 
+ 59'\nDopo il Torso - niente ripartenze\nScarpa: Neo Zen\nPRE (se l ultimo 
+ pasto e a piu di 2.5 h): banana 120 g + 2 gallette (18 g) = C 38 g\nDURANT
+ E: acqua\nPOST (cena entro 60 min): pollo 125 g + riso 100 g crudi + verdu
+ re 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGior
+ nata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g nominali (circa 
+ 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261217-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:RUN - Long Run
+DESCRIPTION:Settimana 13 - CARICO\nDistanza: 16 km\nFC: 130-142 bpm (Z2 - t
+ etto 144 - allarme a 142)\nRespirazione nasale - conversazione fluente - u
+ ltimi km senza accelerare\nDurata: circa 1h35\nUltimo lungo del blocco pri
+ ma della partenza - scarpa: Neo Zen\nPRE (2-3 h prima): pasta 100 g crudi 
+ + 2 uova (100 g) + passata 150 g + olio 8 g = C 86 g - P 25 g (circa 18 ne
+ tte)\nDURANTE: acqua - 2 gel o flask da C 25 g (totale C 50 g): minuto 40 
+ e minuto 75\, ciascuno con 100-150 ml di acqua\nPOST (cena entro 60 min): 
+ pollo 150 g + riso 120 g crudi + verdure 250 g + grana 10 g + olio 10 g = 
+ C 102 g - P 51 g (circa 35 nette)\nGiornata tipo A (lunga): 3050 kcal - C 
+ 390 g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261218-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Settimana 13 - CARICO\nDistanza: 8 km\nFC: 130-144 bpm (Z2 - al
+ larme a 144)\nRespirazione nasale - conversazione fluente\nDurata: circa 4
+ 7'\nUltima uscita prima del volo - idratazione nel pomeriggio\nScarpa: Neo
+  Zen\nPRE (se l ultimo pasto e a piu di 2.5 h): banana 120 g + 2 gallette 
+ (18 g) = C 38 g\nDURANTE: acqua\nPOST (cena entro 60 min): pollo 125 g + r
+ iso 100 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g
+  (circa 30 nette)\nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P
+  158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261219-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Partenza per le Filippine
+DESCRIPTION:Riposo da allenamento - viaggio\nVolo e fuso orario (+7 h): idr
+ atazione\, cammina durante lo scalo\, regola il sonno sul nuovo orario
+CATEGORIES:VIAGGIO
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261220-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:RIPOSO - Camminata
+DESCRIPTION:Vacanza - RECUPERO\nCamminata all aperto 30-45 min per regolare
+  il sonno sul nuovo fuso (+7 h) - nessuna corsa\nIdratazione e pasti regol
+ ari
+CATEGORIES:RIPOSO
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261221-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:GYM - Corpo libero
+DESCRIPTION:Vacanza - MANTENIMENTO\nCorpo libero: Squat bulgaro 3x10 per la
+ to - Flessioni 3x max (RIR 2) - Rematore con elastico o trazioni 3x10 - Po
+ nte glutei 3x15 - Plank 3x45 secondi\nRIR 3 - Durata 30-35 min\nPRE (30-60
+  min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g (circa 19 nette)\
+ nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pane di segale 100 g
+  (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata tipo F (solo pesi)
+ : 2500 kcal - C 300 g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261222-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Vacanza - MANTENIMENTO\nDistanza: 5 km\nFC: sforzo RPE 3-4/10 (
+ conversazione fluente) - tetto 155 bpm in caldo (a casa 144)\nRespirazione
+  nasale - conversazione fluente\nCaldo e umidita: la FC sale a parita di p
+ asso (spesso di 5-15 bpm) - corri all alba o dopo il tramonto\nDurata: cir
+ ca 30'\nPRE: acqua 300-500 ml + banana 120 g o 2 gallette (18 g) = C 38 g\
+ nDURANTE: acqua 250-500 ml ogni 45 min - sopra i 45 min aggiungi sali (sod
+ io)\nPOST (entro 60 min): reintegra liquidi e sali - pollo 125 g + riso 10
+ 0 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circ
+ a 30 nette)\nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g
+  nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261224-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Vacanza - MANTENIMENTO\nDistanza: 6 km\nFC: sforzo RPE 3-4/10 (
+ conversazione fluente) - tetto 155 bpm in caldo (a casa 144)\nRespirazione
+  nasale - conversazione fluente\nCaldo e umidita: la FC sale a parita di p
+ asso (spesso di 5-15 bpm) - corri all alba o dopo il tramonto\nDurata: cir
+ ca 36'\nAl termine 4 allunghi da 20 secondi a ritmo sciolto\nPRE: acqua 30
+ 0-500 ml + banana 120 g o 2 gallette (18 g) = C 38 g\nDURANTE: acqua 250-5
+ 00 ml ogni 45 min - sopra i 45 min aggiungi sali (sodio)\nPOST (entro 60 m
+ in): reintegra liquidi e sali - pollo 125 g + riso 100 g crudi + verdure 2
+ 50 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGiornata
+  tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g nominali (circa 110 
+ nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261226-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:GYM - Corpo libero
+DESCRIPTION:Vacanza - MANTENIMENTO\nCorpo libero: Squat bulgaro 3x10 per la
+ to - Flessioni 3x max (RIR 2) - Rematore con elastico o trazioni 3x10 - Po
+ nte glutei 3x15 - Plank 3x45 secondi\nRIR 3 - Durata 30-35 min\nPRE (30-60
+  min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g (circa 19 nette)\
+ nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pane di segale 100 g
+  (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata tipo F (solo pesi)
+ : 2500 kcal - C 300 g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261227-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Vacanza - MANTENIMENTO\nDistanza: 7 km\nFC: sforzo RPE 3-4/10 (
+ conversazione fluente) - tetto 155 bpm in caldo (a casa 144)\nRespirazione
+  nasale - conversazione fluente\nCaldo e umidita: la FC sale a parita di p
+ asso (spesso di 5-15 bpm) - corri all alba o dopo il tramonto\nDurata: cir
+ ca 42'\nPRE: acqua 300-500 ml + banana 120 g o 2 gallette (18 g) = C 38 g\
+ nDURANTE: acqua 250-500 ml ogni 45 min - sopra i 45 min aggiungi sali (sod
+ io)\nPOST (entro 60 min): reintegra liquidi e sali - pollo 125 g + riso 10
+ 0 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circ
+ a 30 nette)\nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g
+  nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261229-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Vacanza - MANTENIMENTO\nDistanza: 6 km\nFC: sforzo RPE 3-4/10 (
+ conversazione fluente) - tetto 155 bpm in caldo (a casa 144)\nRespirazione
+  nasale - conversazione fluente\nCaldo e umidita: la FC sale a parita di p
+ asso (spesso di 5-15 bpm) - corri all alba o dopo il tramonto\nDurata: cir
+ ca 36'\nAl termine 6 allunghi da 20 secondi a ritmo sciolto\nPRE: acqua 30
+ 0-500 ml + banana 120 g o 2 gallette (18 g) = C 38 g\nDURANTE: acqua 250-5
+ 00 ml ogni 45 min - sopra i 45 min aggiungi sali (sodio)\nPOST (entro 60 m
+ in): reintegra liquidi e sali - pollo 125 g + riso 100 g crudi + verdure 2
+ 50 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circa 30 nette)\nGiornata
+  tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g nominali (circa 110 
+ nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261230-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:GYM - Corpo libero
+DESCRIPTION:Vacanza - MANTENIMENTO\nCorpo libero: Squat bulgaro 3x10 per la
+ to - Flessioni 3x max (RIR 2) - Rematore con elastico o trazioni 3x10 - Po
+ nte glutei 3x15 - Plank 3x45 secondi\nRIR 3 - Durata 30-35 min\nPRE (30-60
+  min prima): banana 120 g + skyr 200 g = C 32 g - P 23 g (circa 19 nette)\
+ nPOST (entro 90 min): 3 uova (150 g) + albumi 100 g + pane di segale 100 g
+  (3 fette) = C 48 g - P 36 g (circa 30 nette)\nGiornata tipo F (solo pesi)
+ : 2500 kcal - C 300 g - P 158 g nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:PALESTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261231-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:RUN - Z2 Facile
+DESCRIPTION:Vacanza - MANTENIMENTO\nDistanza: 5 km\nFC: sforzo RPE 3-4/10 (
+ conversazione fluente) - tetto 155 bpm in caldo (a casa 144)\nRespirazione
+  nasale - conversazione fluente\nCaldo e umidita: la FC sale a parita di p
+ asso (spesso di 5-15 bpm) - corri all alba o dopo il tramonto\nDurata: cir
+ ca 30'\nPRE: acqua 300-500 ml + banana 120 g o 2 gallette (18 g) = C 38 g\
+ nDURANTE: acqua 250-500 ml ogni 45 min - sopra i 45 min aggiungi sali (sod
+ io)\nPOST (entro 60 min): reintegra liquidi e sali - pollo 125 g + riso 10
+ 0 g crudi + verdure 250 g + grana 10 g + olio 10 g = C 87 g - P 43 g (circ
+ a 30 nette)\nGiornata tipo D (corsa facile): 2500 kcal - C 310 g - P 158 g
+  nominali (circa 110 nette) in 4-5 pasti
+CATEGORIES:CORSA
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20270101-1@allenamento
+DTSTAMP:20261208T132443Z
+LAST-MODIFIED:20261208T132443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rientro dalle Filippine
+DESCRIPTION:Riposo da allenamento - viaggio\nDal 2 gennaio fase di rientro:
+  4 uscite facili\, niente qualita nella prima settimana
+CATEGORIES:VIAGGIO
+END:VEVENT
+END:VCALENDAR
